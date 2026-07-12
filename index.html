@@ -1,0 +1,681 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <main class="w-full min-h-screen font-sans">
+
+        <!-- Nav bar -->
+        <nav class="w-full h-[80px] flex justify-between items-center px-[40px] text-lg" id="nav1">
+            <div class="flex items-center gap-[30px] font-semibold">
+                <img class="w-[130px] mr-5"
+                    src="https://imgs.search.brave.com/tzqnRkMQpFVWf-c1-1PAf9NfEGmYTLBsnj2I_GlTsz4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9sb2dv/cy13b3JsZC5uZXQv/d3AtY29udGVudC91/cGxvYWRzLzIwMjMv/MDkvRHJpYmJibGUt/TG9nby01MDB4Mjgx/LnBuZw"
+                    alt="">
+                <h1 class="pt-3 cursor-pointer">Explore <i class="ri-arrow-down-s-line"></i></h1>
+                <h1 class="pt-3 cursor-pointer">Hire a Designer <i class="ri-arrow-down-s-line"></i></h1>
+                <h1 class="pt-3 cursor-pointer">Find Jobs</h1>
+                <h1 class="pt-3 cursor-pointer">Blog</h1>
+            </div>
+            <div>
+                <button class="mt-3 font-bold border-none mr-3 rounded-full p-3">Sign up</button>
+                <button class="mt-3 font-bold border-none rounded-full bg-black text-white px-5 py-3">Log in</button>
+            </div>
+        </nav>
+
+        <div class="text-center leading-tight">
+            <h1 class="mt-12 text-[9.5vh] font-serif">Discover the world's <br>top designers</h1>
+            <p class="text-xl mt-5 text-gray-700">Explore work from the most talented and accomplished designers
+                <br>ready to take on your next project
+            </p>
+        </div>
+
+        <div
+            class="w-[50%] h-[60px] rounded-full bg-[#f3f3f6] relative left-1/2 -translate-x-1/2 mt-7 flex justify-between hover:bg-white hover:border border-pink-200">
+            <input class="w-[80%] h-[60px] bg-transparent rounded-full outline-none px-6 text-black" type="search"
+                placeholder="What are you looking for?">
+            <div class="flex justify-between items-center text-lg gap-4 pr-3">
+                <h1 class="font-semibold text-sm cursor-pointer">Shots <i class="ri-arrow-down-s-line"></i></h1>
+                <i class="ri-search-line bg-[#EC5E95] rounded-[50%] text-white px-3 py-1.5 cursor-pointer"></i>
+            </div>
+        </div>
+
+
+        <div class="w-full flex justify-center items-center gap-4 mt-7">
+            <h1 class="text-zinc-400 px-4 py-1 rounded-full text-base">Trending searches</h1>
+            <h1 class="bg-[#f3f3f6] px-4 py-1 rounded-full text-sm hover:bg-white cursor-pointer">landing page</h1>
+            <h1 class="bg-[#f3f3f6] px-4 py-1 rounded-full text-sm hover:bg-white cursor-pointer">e-commerce</h1>
+            <h1 class="bg-[#f3f3f6] px-4 py-1 rounded-full text-sm hover:bg-white cursor-pointer">mobile app</h1>
+            <h1 class="bg-[#f3f3f6] px-4 py-1 rounded-full text-sm hover:bg-white cursor-pointer">logo design</h1>
+            <h1 class="bg-[#f3f3f6] px-4 py-1 rounded-full text-sm hover:bg-white cursor-pointer">dashboard</h1>
+            <h1 class="bg-[#f3f3f6] px-4 py-1 rounded-full text-sm hover:bg-white cursor-pointer">icons</h1>
+        </div>
+
+        <div class="flex justify-center items-center gap-7 font-semibold capitalize mt-[80px] text-base">
+            <h1 class="border border-zinc-400 py-1 px-3 rounded-xl font-normal cursor-pointer">Popular <i
+                    class="ri-arrow-down-s-line pl-3"></i></h1>
+            <h1 class="ml-[120px] py-1 px-3 rounded-full bg-[#f3f3f6] cursor-pointer">discover</h1>
+            <h1 class="cursor-pointer">animation</h1>
+            <h1 class="cursor-pointer">branding</h1>
+            <h1 class="cursor-pointer">illustration</h1>
+            <h1 class="cursor-pointer">mobile</h1>
+            <h1 class="cursor-pointer">print</h1>
+            <h1 class="cursor-pointer">product design</h1>
+            <h1 class="cursor-pointer">typography</h1>
+            <h1 class="mr-[120px] cursor-pointer">web design</h1>
+            <h1 class="border border-zinc-400 rounded-full py-2 px-4 font-normal text-sm cursor-pointer"><i
+                    class="ri-filter-3-line mr-2"></i>filters</h1>
+        </div>
+
+        <section class="w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 px-[60px] gap-x-7 gap-y-8 mt-8 pb-10">
+            <!-- card1 -->
+            <div class="card-item">
+                <div class="w-full h-[90%] relative overflow-hidden rounded-xl" id="card">
+                    <img class="w-full h-full object-cover"
+                        src="https://cdn.dribbble.com/userupload/18907024/file/original-5e2099f7a0dfc8a56da9dea27c01efd0.jpg?format=webp&resize=1200x900&vertical=center"
+                        alt="">
+                    <div class="bottom">
+                        <div>
+                            <h1 class="font-semibold text-white">Fitness and step coun..</h1>
+                        </div>
+                        <div>
+                            <i class="ri-heart-3-line p-3"></i>
+                            <i class="ri-bookmark-line p-3 ml-3"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[10%] flex justify-between pt-2">
+                    <div class="flex items-center gap-2">
+                        <img class="w-[25px] h-[25px] rounded-[50%]"
+                            src="https://cdn.dribbble.com/users/6454839/avatars/small/a615730b861d93eaebc6a7c1ec276489.jpg?1622535470"
+                            alt="">
+                        <h4 class="text-lg font-semibold">Upnow Studio</h4>
+                        <h4 class="bg-zinc-400 text-white font-semibold px-1 text-sm">PRO</h4>
+                    </div>
+                    <div class="text-sm flex items-center">
+                        <i class="ri-heart-3-fill text-zinc-300 text-base"></i><span
+                            class="pl-1 text-zinc-500 font-semibold">31</span>
+                        <i class="ri-eye-fill pl-2 text-zinc-300 text-base"></i><span
+                            class="pl-1 text-zinc-500 font-semibold">6.6k</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- card2 -->
+            <div class="card-item">
+                <div class="w-full h-[90%] relative overflow-hidden rounded-xl" id="card">
+                    <video autoplay loop muted class="w-full h-full object-cover"
+                        src="https://cdn.dribbble.com/userupload/18911729/file/original-31b3d222d1c9ab101d5d197eb36b672a.mp4"></video>
+                    <div class="bottom">
+                        <div>
+                            <h1 class="font-semibold text-white">Hero 3D and Anima...</h1>
+                        </div>
+                        <div>
+                            <i class="ri-heart-3-line p-3"></i>
+                            <i class="ri-bookmark-line p-3 ml-3"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[10%] flex justify-between pt-2">
+                    <div class="flex items-center gap-2">
+                        <img class="w-[25px] h-[25px] rounded-[50%]"
+                            src="https://cdn.dribbble.com/users/14228077/avatars/small/0ddad37879c5ad169f685c663beba922.png?1693571474"
+                            alt="">
+                        <h4 class="text-lg font-semibold">FANCY</h4>
+                        <h4 class="bg-zinc-400 text-white font-semibold px-1 text-sm">TEAM</h4>
+                    </div>
+                    <div class="text-sm flex items-center">
+                        <i class="ri-heart-3-fill text-zinc-300 text-base"></i><span
+                            class="pl-1 text-zinc-500 font-semibold">142</span>
+                        <i class="ri-eye-fill pl-2 text-zinc-300 text-base"></i><span
+                            class="pl-1 text-zinc-500 font-semibold">12.1k</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- card3 -->
+            <div class="card-item">
+                <div class="w-full h-[90%] relative overflow-hidden rounded-xl" id="card">
+                    <img class="w-full h-full object-cover"
+                        src="https://cdn.dribbble.com/userupload/18901623/file/original-210a7d935d18d0e855078ea64bc541fa.jpg?resize=2048x1536&vertical=center"
+                        alt="">
+                    <div class="bottom">
+                        <div>
+                            <h1 class="font-semibold text-white">Liverage Crypto trading...</h1>
+                        </div>
+                        <div>
+                            <i class="ri-heart-3-line p-3"></i>
+                            <i class="ri-bookmark-line p-3 ml-3"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[10%] flex justify-between pt-2">
+                    <div class="flex items-center gap-2">
+                        <img class="w-[25px] h-[25px] rounded-[50%]"
+                            src="https://cdn.dribbble.com/users/1043230/avatars/normal/092502a9a3cea1c44dd5e5f9939430b4.png?1540212885"
+                            alt="">
+                        <h4 class="text-lg font-semibold">Extej UI UX Design...</h4>
+                        <h4 class="bg-zinc-400 text-white font-semibold px-1 text-sm">TEAM</h4>
+                    </div>
+                    <div class="text-sm flex items-center">
+                        <i class="ri-heart-3-fill text-zinc-300 text-base"></i><span
+                            class="pl-1 text-zinc-500 font-semibold">205</span>
+                        <i class="ri-eye-fill pl-2 text-zinc-300 text-base"></i><span
+                            class="pl-1 text-zinc-500 font-semibold">18.2k</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- card4 -->
+            <div class="card-item">
+                <div class="w-full h-[90%] relative overflow-hidden rounded-xl" id="card">
+                    <img class="w-full h-full object-cover"
+                        src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTUAFkc_YuO9UqLK_k259cfor0lJqPhT1Tx1OdlPrqsZYrJqH5M"
+                        alt="">
+                    <div class="bottom">
+                        <div>
+                            <h1 class="font-semibold text-white">Plexo</h1>
+                        </div>
+                        <div>
+                            <i class="ri-heart-3-line p-3"></i>
+                            <i class="ri-bookmark-line p-3 ml-3"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[10%] flex justify-between pt-2">
+                    <div class="flex items-center gap-2">
+                        <img class="w-[25px] h-[25px] rounded-[50%]"
+                            src="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTqVtLSsDdNCZFjXlyOUPTADSVAAOb-kRN6eIGdKtu6OFAQi-h3"
+                            alt="">
+                        <h4 class="text-lg font-semibold">Emote</h4>
+                        <h4 class="bg-zinc-400 text-white font-semibold px-1 text-sm">TEAM</h4>
+                    </div>
+                    <div class="text-sm flex items-center">
+                        <i class="ri-heart-3-fill text-zinc-300 text-base"></i><span
+                            class="pl-1 text-zinc-500 font-semibold">89</span>
+                        <i class="ri-eye-fill pl-2 text-zinc-300 text-base"></i><span
+                            class="pl-1 text-zinc-500 font-semibold">4.3k</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- card5 -->
+            <div class="card-item">
+                <div class="w-full h-[90%] relative overflow-hidden rounded-xl" id="card">
+                    <img class="w-full h-full object-cover"
+                        src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSKrgEjf495sbD4_mnJparBwiaVRBGhJgZYgw3fEsrs7Xvrk-CK"
+                        alt="">
+                    <div class="bottom">
+                        <div>
+                            <h1 class="font-semibold text-white">Altecho-Webdesign</h1>
+                        </div>
+                        <div>
+                            <i class="ri-heart-3-line p-3"></i>
+                            <i class="ri-bookmark-line p-3 ml-3"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[10%] flex justify-between pt-2">
+                    <div class="flex items-center gap-2">
+                        <img class="w-[25px] h-[25px] rounded-[50%]"
+                            src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRmjPK3UA5yOCC7GmMQvZXCp1odd1C4rtgIY1_QzTVQHwJz7yot"
+                            alt="">
+                        <h4 class="text-lg font-semibold">Victa Ville</h4>
+                        <h4 class="bg-zinc-400 text-white font-semibold px-1 text-sm">PRO</h4>
+                    </div>
+                    <div class="text-sm flex items-center">
+                        <i class="ri-heart-3-fill text-zinc-300 text-base"></i><span
+                            class="pl-1 text-zinc-500 font-semibold">145</span>
+                        <i class="ri-eye-fill pl-2 text-zinc-300 text-base"></i><span
+                            class="pl-1 text-zinc-500 font-semibold">9.1k</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- card6 -->
+            <div class="card-item">
+                <div class="w-full h-[90%] relative overflow-hidden rounded-xl" id="card">
+                    <img class="w-full h-full object-cover"
+                        src="https://cdn.dribbble.com/userupload/15858473/file/original-4b3c43159ee3f725177f53d844da029e.png?format=webp&resize=400x300&vertical=center"
+                        alt="">
+                    <div class="bottom">
+                        <div>
+                            <h1 class="font-semibold text-white">Fitness and step coun..</h1>
+                        </div>
+                        <div>
+                            <i class="ri-heart-3-line p-3"></i>
+                            <i class="ri-bookmark-line p-3 ml-3"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[10%] flex justify-between pt-2">
+                    <div class="flex items-center gap-2">
+                        <img class="w-[25px] h-[25px] rounded-[50%]"
+                            src="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRAV-UQiUI4Uqgrmz9i9BxsWprqd0MeKCidGBK7QqngzehNGbGN"
+                            alt="">
+                        <h4 class="text-lg font-semibold">Bonsai</h4>
+                        <h4 class="bg-zinc-400 text-white font-semibold px-1 text-sm">TEAM</h4>
+                    </div>
+                    <div class="text-sm flex items-center">
+                        <i class="ri-heart-3-fill text-zinc-300 text-base"></i><span
+                            class="pl-1 text-zinc-500 font-semibold">92</span>
+                        <i class="ri-eye-fill pl-2 text-zinc-300 text-base"></i><span
+                            class="pl-1 text-zinc-500 font-semibold">5.4k</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- card7 -->
+            <div class="card-item">
+                <div class="w-full h-[90%] relative overflow-hidden rounded-xl" id="card">
+                    <img class="w-full h-full object-cover"
+                        src="https://cdn.dribbble.com/userupload/18865610/file/original-12d4aa04f52edb097fb1c7c7afd299be.jpg?resize=2048x1536&vertical=center"
+                        alt="">
+                    <div class="bottom">
+                        <div>
+                            <h1 class="font-semibold text-white">Doverange.</h1>
+                        </div>
+                        <div>
+                            <i class="ri-heart-3-line p-3"></i>
+                            <i class="ri-bookmark-line p-3 ml-3"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[10%] flex justify-between pt-2">
+                    <div class="flex items-center gap-2">
+                        <img class="w-[25px] h-[25px] rounded-[50%]"
+                            src="https://cdn.dribbble.com/users/22136/avatars/normal/9ab8f67def79c1b8c442ee1874999148.jpg?1411082459"
+                            alt="">
+                        <h4 class="text-lg font-semibold">Type08(alen pavlovic)</h4>
+                        <h4 class="bg-zinc-400 text-white font-semibold px-1 text-sm">PRO</h4>
+                    </div>
+                    <div class="text-sm flex items-center">
+                        <i class="ri-heart-3-fill text-zinc-300 text-base"></i><span
+                            class="pl-1 text-zinc-500 font-semibold">310</span>
+                        <i class="ri-eye-fill pl-2 text-zinc-300 text-base"></i><span
+                            class="pl-1 text-zinc-500 font-semibold">22.5k</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- card8 -->
+            <div class="card-item">
+                <div class="w-full h-[90%] relative overflow-hidden rounded-xl" id="card">
+                    <img class="w-full h-full object-cover"
+                        src="https://cdn.dribbble.com/userupload/18745259/file/original-b68eb0e9a7361ee5ba9cc3a80d2df391.png?resize=2048x1536&vertical=center"
+                        alt="">
+                    <div class="bottom">
+                        <div>
+                            <h1 class="font-semibold text-white">Financial Mobile App</h1>
+                        </div>
+                        <div>
+                            <i class="ri-heart-3-line p-3"></i>
+                            <i class="ri-bookmark-line p-3 ml-3"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[10%] flex justify-between pt-2">
+                    <div class="flex items-center gap-2">
+                        <img class="w-[25px] h-[25px] rounded-[50%]"
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr4UJ1ALvfiH32CWz9ptosQv3IaF7ywsK121OzP3wpVQab_kWx"
+                            alt="">
+                        <h4 class="text-lg font-semibold">Ronus IT|UI UX Tec..</h4>
+                        <h4 class="bg-zinc-400 text-white font-semibold px-1 text-sm">PRO</h4>
+                    </div>
+                    <div class="text-sm flex items-center">
+                        <i class="ri-heart-3-fill text-zinc-300 text-base"></i><span
+                            class="pl-1 text-zinc-500 font-semibold">178</span>
+                        <i class="ri-eye-fill pl-2 text-zinc-300 text-base"></i><span
+                            class="pl-1 text-zinc-500 font-semibold">11.8k</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- card9 -->
+            <div class="card-item">
+                <div class="w-full h-[90%] relative overflow-hidden rounded-xl" id="card">
+                    <img class="w-full h-full object-cover"
+                        src="https://cdn.dribbble.com/userupload/18827550/file/still-de60b218b87ac00cf7cfe46096701d1e.png"
+                        alt="">
+                    <div class="bottom">
+                        <div>
+                            <h1 class="font-semibold text-white">Animated Landing Page....</h1>
+                        </div>
+                        <div>
+                            <i class="ri-heart-3-line p-3"></i>
+                            <i class="ri-bookmark-line p-3 ml-3"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[10%] flex justify-between pt-2">
+                    <div class="flex items-center gap-2">
+                        <img class="w-[25px] h-[25px] rounded-[50%]"
+                            src="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR2osH0NRs_I-PfdFug2411nbdE3CjAovZED_TU76r1qkaxHGU0"
+                            alt="">
+                        <h4 class="text-lg font-semibold">Bato</h4>
+                        <h4 class="bg-zinc-400 text-white font-semibold px-1 text-sm">TEAM</h4>
+                    </div>
+                    <div class="text-sm flex items-center">
+                        <i class="ri-heart-3-fill text-zinc-300 text-base"></i><span
+                            class="pl-1 text-zinc-500 font-semibold">84</span>
+                        <i class="ri-eye-fill pl-2 text-zinc-300 text-base"></i><span
+                            class="pl-1 text-zinc-500 font-semibold">3.9k</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- card10 -->
+            <div class="card-item">
+                <div class="w-full h-[90%] relative overflow-hidden rounded-xl" id="card">
+                    <img class="w-full h-full object-cover"
+                        src="https://cdn.dribbble.com/userupload/18911414/file/original-30a8ff6ccc76a95d36dfb7700deb384e.jpg?resize=2048x1536&vertical=center"
+                        alt="">
+                    <div class="bottom">
+                        <div>
+                            <h1 class="font-semibold text-white">Finanace Logo</h1>
+                        </div>
+                        <div>
+                            <i class="ri-heart-3-line p-3"></i>
+                            <i class="ri-bookmark-line p-3 ml-3"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[10%] flex justify-between pt-2">
+                    <div class="flex items-center gap-2">
+                        <img class="w-[25px] h-[25px] rounded-[50%]"
+                            src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQX-wXufbK_mYnp7xam8hNMD5rVHbpykQ7eZurwtxuix2tVCRFC"
+                            alt="">
+                        <h4 class="text-lg font-semibold">Jovel Ahmed</h4>
+                        <h4 class="bg-zinc-400 text-white font-semibold px-1 text-sm">PRO</h4>
+                    </div>
+                    <div class="text-sm flex items-center">
+                        <i class="ri-heart-3-fill text-zinc-300 text-base"></i><span
+                            class="pl-1 text-zinc-500 font-semibold">120</span>
+                        <i class="ri-eye-fill pl-2 text-zinc-300 text-base"></i><span
+                            class="pl-1 text-zinc-500 font-semibold">7.2k</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- card11 -->
+            <div class="card-item">
+                <div class="w-full h-[90%] relative overflow-hidden rounded-xl" id="card">
+                    <img class="w-full h-full object-cover"
+                        src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRnK7O3CGOQBZ6H-LbEe1lYWHnf3y3zdz24zTT2o1XRL1bJ4nxh"
+                        alt="">
+                    <div class="bottom">
+                        <div>
+                            <h1 class="font-semibold text-white">Rapid Rabbit Logo</h1>
+                        </div>
+                        <div>
+                            <i class="ri-heart-3-line p-3"></i>
+                            <i class="ri-bookmark-line p-3 ml-3"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[10%] flex justify-between pt-2">
+                    <div class="flex items-center gap-2">
+                        <img class="w-[25px] h-[25px] rounded-[50%]"
+                            src="https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?q=80&w=100&auto=format&fit=crop"
+                            alt="">
+                        <h4 class="text-lg font-semibold">Levi Lowell</h4>
+                        <h4 class="bg-zinc-400 text-white font-semibold px-1 text-sm">TEAM</h4>
+                    </div>
+                    <div class="text-sm flex items-center">
+                        <i class="ri-heart-3-fill text-zinc-300 text-base"></i><span
+                            class="pl-1 text-zinc-500 font-semibold">240</span>
+                        <i class="ri-eye-fill pl-2 text-zinc-300 text-base"></i><span
+                            class="pl-1 text-zinc-500 font-semibold">15.6k</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- card12 -->
+            <div class="card-item">
+                <div class="w-full h-[90%] relative overflow-hidden rounded-xl" id="card">
+                    <img class="w-full h-full object-cover"
+                        src="https://cdn.dribbble.com/userupload/43550394/file/original-996083e3d8cafcf00bbd0b44579f4f78.jpg?resize=1504x1128&vertical=center"
+                        alt="">
+                    <div class="bottom">
+                        <div>
+                            <h1 class="font-semibold text-white">Free Sample Pack|u......</h1>
+                        </div>
+                        <div>
+                            <i class="ri-heart-3-line p-3"></i>
+                            <i class="ri-bookmark-line p-3 ml-3"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="w-full h-[10%] flex justify-between pt-2">
+                    <div class="flex items-center gap-2">
+                        <img class="w-[25px] h-[25px] rounded-[50%]"
+                            src="https://a5.behance.net/07f5f81f097ef6ac5b4af7e819670062b6b85c70/img/creator_pro/testimonials/ulysses.webp"
+                            alt="">
+                        <h4 class="text-lg font-semibold">Ulysses Design Co.</h4>
+                        <h4 class="bg-zinc-400 text-white font-semibold px-1 text-sm">PRO</h4>
+                    </div>
+                    <div class="text-sm flex items-center">
+                        <i class="ri-heart-3-fill text-zinc-300 text-base"></i><span
+                            class="pl-1 text-zinc-500 font-semibold">195</span>
+                        <i class="ri-eye-fill pl-2 text-zinc-300 text-base"></i><span
+                            class="pl-1 text-zinc-500 font-semibold">13.1k</span>
+                    </div>
+                </div>
+            </div>
+
+
+        </section>
+
+
+        <div class="w-full flex justify-between items-center px-[60px] py-20 relative">
+            <div></div>
+            <button
+                class="bg-black text-white font-semibold px-6 py-2   rounded-full hover:bg-zinc-800 transition text-lg">Sign
+                up to continue</button>
+            <a href="#nav1"
+                class="w-12 h-12 rounded-full bg-zinc-200 flex items-center justify-center text-zinc-700 hover:bg-zinc-300 transition shadow-sm">
+                <i class="ri-arrow-up-line text-xl"></i>
+            </a>
+        </div>
+
+
+        <div class="logo-marquee-container">
+            <div class="logo-marquee-track ">
+                <div class="logo-marquee-group">
+                    <svg width="45" height="40" viewBox="0 0 45 40" fill="none" xmlns="http://www.w3.org/2000/svg"
+                        class="text-black h-28 w-auto">
+                        <path
+                            d="M 12 6 H 33 C 40.7 6 45 12.3 45 20 C 45 27.7 40.7 34 33 34 H 12 C 4.3 34 0 27.7 0 20 C 0 12.3 4.3 6 12 6 Z"
+                            stroke="currentColor" stroke-width="3" stroke-linecap="round" />
+                        <path
+                            d="M 12 12 H 33 C 37.4 12 40 15.6 40 20 C 40 24.4 37.4 28 33 28 H 12 C 7.6 28 5 24.4 5 20 C 5 15.6 7.6 12 12 12 Z"
+                            stroke="currentColor" stroke-width="3" stroke-linecap="round" />
+                        <path
+                            d="M 12 18 H 33 C 34.1 18 35 18.9 35 20 C 35 21.1 34.1 22 33 22 H 12 C 10.9 22 10 21.1 10 20 C 10 18.9 10.9 18 12 18 Z"
+                            stroke="currentColor" stroke-width="3" stroke-linecap="round" />
+                        <circle cx="39" cy="8" r="1.5" fill="currentColor" />
+                    </svg>
+
+                    <svg width="60" height="40" viewBox="0 0 60 40" fill="none" xmlns="http://www.w3.org/2000/svg"
+                        class="text-black h-28 w-auto">
+                        <path
+                            d="M 15 20 C 15 14.5 19.5 10 25 10 C 27.8 10 30.3 11.2 32 13.1 C 33.7 11.2 36.2 10 39 10 C 44.5 10 49 14.5 49 20 C 49 25.5 44.5 30 39 30 C 36.2 30 33.7 28.8 32 26.9 C 30.3 28.8 27.8 30 25 30 C 19.5 30 15 25.5 15 20 Z"
+                            stroke="currentColor" stroke-width="4.5" stroke-linejoin="round" />
+                        <path
+                            d="M 25 20 C 25 14.5 29.5 10 35 10 C 40.5 10 45 14.5 45 20 C 45 25.5 40.5 30 35 30 C 29.5 30 25 25.5 25 20 Z"
+                            stroke="currentColor" stroke-width="4.5" stroke-linejoin="round" />
+                    </svg>
+
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg"
+                        class="text-black h-28 w-auto">
+                        <path d="M 6 6 H 16 V 34 H 6 Z" fill="currentColor" />
+                        <path d="M 16 6 L 27 22 V 34 H 17 Z" fill="currentColor" />
+                        <path d="M 27 18 H 37 V 34 H 27 Z" fill="currentColor" />
+                        <rect x="27" y="6" width="10" height="9" fill="currentColor" />
+                    </svg>
+
+                    <svg width="140" height="40" viewBox="0 0 140 40" fill="none" xmlns="http://www.w3.org/2000/svg"
+                        class="text-black h-28 w-auto">
+                        <rect x="5" y="18" width="3" height="8" fill="currentColor" rx="1.5" />
+                        <rect x="11" y="14" width="3" height="16" fill="currentColor" rx="1.5" />
+                        <rect x="17" y="10" width="3" height="24" fill="currentColor" rx="1.5" />
+                        <rect x="23" y="16" width="3" height="12" fill="currentColor" rx="1.5" />
+                        <text x="36" y="27" font-family="system-ui, sans-serif" font-weight="800" font-size="16"
+                            fill="currentColor" letter-spacing="1">LOGOIPSUM</text>
+                    </svg>
+
+
+                    <svg width="100" height="40" viewBox="0 0 100 40" fill="none" xmlns="http://www.w3.org/2000/svg"
+                        class="text-black h-28 w-auto">
+                        <rect x="5" y="8" width="24" height="24" rx="3" stroke="currentColor" stroke-width="4.5"
+                            fill="none" />
+                        <rect x="12" y="15" width="10" height="10" fill="currentColor" />
+                        <text x="38" y="27" font-family="system-ui, sans-serif" font-weight="900" font-size="18"
+                            fill="currentColor" letter-spacing="1.5">LOGO</text>
+                    </svg>
+
+                    <svg width="140" height="40" viewBox="0 0 140 40" fill="none" xmlns="http://www.w3.org/2000/svg"
+                        class="text-black h-28 w-auto">
+                        <path d="M 12 14 L 20 20 L 28 14 M 20 20 V 28" stroke="currentColor" stroke-width="3"
+                            stroke-linecap="round" />
+                        <circle cx="12" cy="14" r="3.5" fill="currentColor" />
+                        <circle cx="20" cy="20" r="3.5" fill="currentColor" />
+                        <circle cx="28" cy="14" r="3.5" fill="currentColor" />
+                        <circle cx="20" cy="28" r="3.5" fill="currentColor" />
+                        <circle cx="12" cy="26" r="3.5" fill="currentColor" />
+                        <path d="M 12 26 L 20 20" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
+                        <text x="40" y="26" font-family="system-ui, sans-serif" font-weight="700" font-size="16"
+                            fill="currentColor" letter-spacing="0.5">logoipsum</text>
+                    </svg>
+                </div>
+
+
+                <div class="logo-marquee-group">
+
+                    <svg width="45" height="40" viewBox="0 0 45 40" fill="none" xmlns="http://www.w3.org/2000/svg"
+                        class="text-black h-28 w-auto">
+                        <path
+                            d="M 12 6 H 33 C 40.7 6 45 12.3 45 20 C 45 27.7 40.7 34 33 34 H 12 C 4.3 34 0 27.7 0 20 C 0 12.3 4.3 6 12 6 Z"
+                            stroke="currentColor" stroke-width="3" stroke-linecap="round" />
+                        <path
+                            d="M 12 12 H 33 C 37.4 12 40 15.6 40 20 C 40 24.4 37.4 28 33 28 H 12 C 7.6 28 5 24.4 5 20 C 5 15.6 7.6 12 12 12 Z"
+                            stroke="currentColor" stroke-width="3" stroke-linecap="round" />
+                        <path
+                            d="M 12 18 H 33 C 34.1 18 35 18.9 35 20 C 35 21.1 34.1 22 33 22 H 12 C 10.9 22 10 21.1 10 20 C 10 18.9 10.9 18 12 18 Z"
+                            stroke="currentColor" stroke-width="3" stroke-linecap="round" />
+                        <circle cx="39" cy="8" r="1.5" fill="currentColor" />
+                    </svg>
+
+
+                    <svg width="60" height="40" viewBox="0 0 60 40" fill="none" xmlns="http://www.w3.org/2000/svg"
+                        class="text-black h-28 w-auto">
+                        <path
+                            d="M 15 20 C 15 14.5 19.5 10 25 10 C 27.8 10 30.3 11.2 32 13.1 C 33.7 11.2 36.2 10 39 10 C 44.5 10 49 14.5 49 20 C 49 25.5 44.5 30 39 30 C 36.2 30 33.7 28.8 32 26.9 C 30.3 28.8 27.8 30 25 30 C 19.5 30 15 25.5 15 20 Z"
+                            stroke="currentColor" stroke-width="4.5" stroke-linejoin="round" />
+                        <path
+                            d="M 25 20 C 25 14.5 29.5 10 35 10 C 40.5 10 45 14.5 45 20 C 45 25.5 40.5 30 35 30 C 29.5 30 25 25.5 25 20 Z"
+                            stroke="currentColor" stroke-width="4.5" stroke-linejoin="round" />
+                    </svg>
+
+
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg"
+                        class="text-black h-28 w-auto">
+                        <path d="M 6 6 H 16 V 34 H 6 Z" fill="currentColor" />
+                        <path d="M 16 6 L 27 22 V 34 H 17 Z" fill="currentColor" />
+                        <path d="M 27 18 H 37 V 34 H 27 Z" fill="currentColor" />
+                        <rect x="27" y="6" width="10" height="9" fill="currentColor" />
+                    </svg>
+
+
+                    <svg width="140" height="40" viewBox="0 0 140 40" fill="none" xmlns="http://www.w3.org/2000/svg"
+                        class="text-black h-28 w-auto">
+                        <rect x="5" y="18" width="3" height="8" fill="currentColor" rx="1.5" />
+                        <rect x="11" y="14" width="3" height="16" fill="currentColor" rx="1.5" />
+                        <rect x="17" y="10" width="3" height="24" fill="currentColor" rx="1.5" />
+                        <rect x="23" y="16" width="3" height="12" fill="currentColor" rx="1.5" />
+                        <text x="36" y="27" font-family="system-ui, sans-serif" font-weight="800" font-size="16"
+                            fill="currentColor" letter-spacing="1">LOGOIPSUM</text>
+                    </svg>
+
+                    <svg width="100" height="40" viewBox="0 0 100 40" fill="none" xmlns="http://www.w3.org/2000/svg"
+                        class="text-black h-28 w-auto">
+                        <rect x="5" y="8" width="24" height="24" rx="3" stroke="currentColor" stroke-width="4.5"
+                            fill="none" />
+                        <rect x="12" y="15" width="10" height="10" fill="currentColor" />
+                        <text x="38" y="27" font-family="system-ui, sans-serif" font-weight="900" font-size="18"
+                            fill="currentColor" letter-spacing="1.5">LOGO</text>
+                    </svg>
+
+                    <svg width="140" height="40" viewBox="0 0 140 40" fill="none" xmlns="http://www.w3.org/2000/svg"
+                        class="text-black h-28 w-auto">
+                        <path d="M 12 14 L 20 20 L 28 14 M 20 20 V 28" stroke="currentColor" stroke-width="3"
+                            stroke-linecap="round" />
+                        <circle cx="12" cy="14" r="3.5" fill="currentColor" />
+                        <circle cx="20" cy="20" r="3.5" fill="currentColor" />
+                        <circle cx="28" cy="14" r="3.5" fill="currentColor" />
+                        <circle cx="20" cy="28" r="3.5" fill="currentColor" />
+                        <circle cx="12" cy="26" r="3.5" fill="currentColor" />
+                        <path d="M 12 26 L 20 20" stroke="currentColor" stroke-width="3" stroke-linecap="round" />
+                        <text x="40" y="26" font-family="system-ui, sans-serif" font-weight="700" font-size="16"
+                            fill="currentColor" letter-spacing="0.5">logoipsum</text>
+                    </svg>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="w-full bg-white px-[200px] pt-14 pb-8 mt-6">
+            <div class="flex justify-between items-center pb-8 text-sm">
+                <div class="flex items-center">
+                    <img class="w-[150px]"
+                        src="https://imgs.search.brave.com/tzqnRkMQpFVWf-c1-1PAf9NfEGmYTLBsnj2I_GlTsz4/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9sb2dv/cy13b3JsZC5uZXQv/d3AtY29udGVudC91/cGxvYWRzLzIwMjMv/MDkvRHJpYmJibGUt/TG9nby01MDB4Mjgx/LnBuZw"
+                        alt="Dribbble Logo">
+                </div>
+                <div class="flex gap-8 font-semibold text-zinc-800 text-[20px]">
+                    <a href="#" class="hover:text-zinc-500 transition">For designers</a>
+                    <a href="#" class="hover:text-zinc-500 transition">Hire talent</a>
+                    <a href="#" class="hover:text-zinc-500 transition">Inspiration</a>
+                    <a href="#" class="hover:text-zinc-500 transition">Advertising</a>
+                    <a href="#" class="hover:text-zinc-500 transition">Blog</a>
+                    <a href="#" class="hover:text-zinc-500 transition">About</a>
+                    <a href="#" class="hover:text-zinc-500 transition">Careers</a>
+                    <a href="#" class="hover:text-zinc-500 transition">Support</a>
+                </div>
+
+                <div class="flex gap-4 text-black text-[30px] items-center">
+                    <a href="#" class="hover:text-zinc-500 transition"><i class="ri-twitter-fill"></i></a>
+                    <a href="#" class="hover:text-zinc-500 transition"><i class="ri-facebook-box-fill"></i></a>
+                    <a href="#" class="hover:text-zinc-500 transition"><i class="ri-instagram-line"></i></a>
+                    <a href="#" class="hover:text-zinc-500 transition"><i class="ri-pinterest-fill"></i></a>
+                </div>
+            </div>
+
+            <div class="flex justify-between items-center pt-8 text-[11px] text-zinc-400 text-[18px]">
+                <div class="flex gap-5">
+                    <span>© 2025 Dribbble</span>
+                    <a href="#" class="hover:text-zinc-600 transition">Terms</a>
+                    <a href="#" class="hover:text-zinc-600 transition">Privacy</a>
+                    <a href="#" class="hover:text-zinc-600 transition">Cookies</a>
+                </div>
+                <div class="flex gap-5">
+                    <a href="#" class="hover:text-zinc-600 transition">Jobs</a>
+                    <a href="#" class="hover:text-zinc-600 transition">Designers</a>
+                    <a href="#" class="hover:text-zinc-600 transition">Freelancers</a>
+                    <a href="#" class="hover:text-zinc-600 transition">Tags</a>
+                    <a href="#" class="hover:text-zinc-600 transition">Places</a>
+                    <a href="#" class="hover:text-zinc-600 transition">Resources</a>
+                </div>
+            </div>
+        </footer>
+
+    </main>
+</body>
+
+</html>
